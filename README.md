@@ -11,7 +11,7 @@ Soy un apasionado por el desarrollo web y me copa meterme en proyectos interesan
 
 [<img align="left" alt="LinkedIn" width="22px" src="https://raw.githubusercontent.com/paulrobertlloyd/socialmediaicons/main/linkedin-16x16.png" />][linkedin]
 [<img align="left" alt="GitHub" width="22px" src="https://raw.githubusercontent.com/paulrobertlloyd/socialmediaicons/main/github-16x16.png" />][github]
-[Mi Empresa (web)][miweb]
+[CEO en CARETUC (web)][miweb]
 
 <br />
 
@@ -21,7 +21,7 @@ Soy un apasionado por el desarrollo web y me copa meterme en proyectos interesan
 
 [linkedin]: https://www.linkedin.com/in/leonelanadon/
 [github]: https://github.com/LeonelAnadon
-[miweb]: https://leonelanadon.duco.lat](https://caretuc.xyz/
+[miweb]: https://caretuc.xyz/
 
 <hr />
 
