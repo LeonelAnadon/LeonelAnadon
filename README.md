@@ -15,10 +15,6 @@ Soy un apasionado por el desarrollo web y me copa meterme en proyectos interesan
 
 <br />
 
-## Editor de código gratuito para hacer pruebas. Fork it if you want! 😁
-
-- [RamJS: Editor código JS Online](https://ramjs.resolvitas.lol) 📟
-
 [linkedin]: https://www.linkedin.com/in/leonelanadon/
 [github]: https://github.com/LeonelAnadon
 [miweb]: https://caretuc.xyz/
